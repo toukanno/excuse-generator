@@ -19,3 +19,11 @@ open index.html
 
 - ブラウザだけで完結する言い訳ジェネレーターアプリ
 - データはlocalStorageに保存（該当する場合）
+
+## デモ
+
+https://toukanno.github.io/excuse-generator/
+
+## ライセンス
+
+[MIT License](LICENSE)
